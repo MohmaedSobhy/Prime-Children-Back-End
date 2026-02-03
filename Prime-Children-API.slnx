@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Prime-Children-API/Prime-Children-API.csproj" />
+  <Project Path="Prime-Children.Core/Prime-Children.Core.csproj" />
+  <Project Path="Prime-Children.Data/Prime-Children.Data.csproj" />
+  <Project Path="Prime-Children.Infastructure/Prime-Children.Infastructure.csproj" />
+  <Project Path="Prime-Children.Services/Prime-Children.Services.csproj" />
+</Solution>

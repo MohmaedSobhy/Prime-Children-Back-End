@@ -1,0 +1,17 @@
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Services.deps.json
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Services.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Services.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Data.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Infastructure.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Data.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\bin\Debug\net10.0\Prime-Children.Infastructure.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.csproj.AssemblyReference.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.GeneratedMSBuildEditorConfig.editorconfig
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.AssemblyInfoInputs.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.AssemblyInfo.cs
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.csproj.CoreCompileInputs.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Ch.A939BDC9.Up2Date
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\refint\Prime-Children.Services.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\Prime-Children.Services.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Services\obj\Debug\net10.0\ref\Prime-Children.Services.dll

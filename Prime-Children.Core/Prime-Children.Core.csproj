@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Prime_Children.Core</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Prime-Children.Data\Prime-Children.Data.csproj" />
+    <ProjectReference Include="..\Prime-Children.Infastructure\Prime-Children.Infastructure.csproj" />
+    <ProjectReference Include="..\Prime-Children.Services\Prime-Children.Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\Recourse\" />
+    <Folder Include="Features\Accounts\Queries\" />
+    <Folder Include="Features\Activities\Commands\" />
+    <Folder Include="Features\Activities\Queries\" />
+    <Folder Include="Features\Attendances\Queries\Handler\" />
+    <Folder Include="Features\Attendances\Queries\Model\" />
+    <Folder Include="Features\Head Manager\Commands\Response\" />
+    <Folder Include="Features\Meals\Queries\" />
+    <Folder Include="Features\Notes\Commands\" />
+    <Folder Include="Features\Notes\Queries\" />
+    <Folder Include="Features\Students\Commands\Response\" />
+    <Folder Include="Features\Teachers\Commands\Validations\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.2" />
+  </ItemGroup>
+
+</Project>

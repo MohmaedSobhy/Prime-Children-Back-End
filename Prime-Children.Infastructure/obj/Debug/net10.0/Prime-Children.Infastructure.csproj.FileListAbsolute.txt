@@ -1,0 +1,17 @@
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\bin\Debug\net10.0\Prime-Children.Infastructure.deps.json
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\bin\Debug\net10.0\Prime-Children.Infastructure.runtimeconfig.json
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\bin\Debug\net10.0\Prime-Children.Infastructure.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\bin\Debug\net10.0\Prime-Children.Infastructure.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\bin\Debug\net10.0\Prime-Children.Data.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\bin\Debug\net10.0\Prime-Children.Data.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.csproj.AssemblyReference.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.AssemblyInfoInputs.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.AssemblyInfo.cs
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.csproj.CoreCompileInputs.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Ch.70F590FA.Up2Date
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\refint\Prime-Children.Infastructure.dll
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.pdb
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\Prime-Children.Infastructure.genruntimeconfig.cache
+F:\Prime - Project\Prime-Children-API\Prime-Children.Infastructure\obj\Debug\net10.0\ref\Prime-Children.Infastructure.dll

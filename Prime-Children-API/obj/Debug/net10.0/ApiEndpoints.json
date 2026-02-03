@@ -1,0 +1,760 @@
+[
+  {
+    "ContainingType": "Prime_Children_API.Controllers.AccountController",
+    "Method": "Login",
+    "RelativePath": "Account",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "authCommand",
+        "Type": "Prime_Children.Core.Features.Authentication.Commands.Models.LoginCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.AccountController",
+    "Method": "UpdatePassword",
+    "RelativePath": "Account/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "authCommand",
+        "Type": "Prime_Children.Core.Features.Accounts.Commands.Models.ChangePasswordCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.AttendancesController",
+    "Method": "CreateAttendancesForStudent",
+    "RelativePath": "Attendances/Student",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "Prime_Children.Core.Features.Attendances.Command.Model.CreateAttendancesForStudentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.AttendancesController",
+    "Method": "CreateAttendancesForTeacher",
+    "RelativePath": "Attendances/Teacher",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "Prime_Children.Core.Features.Attendances.Command.Model.CreateAttendancesForTeacherCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.BranchNurseryController",
+    "Method": "CreateBranchNursery",
+    "RelativePath": "BranchNursery",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "branch",
+        "Type": "Prime_Children.Core.Features.Branch_Nursery.Commands.Models.CreateBranchNurseryCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.BranchNurseryController",
+    "Method": "DeleteBranchNursery",
+    "RelativePath": "BranchNursery/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.BranchNurseryController",
+    "Method": "DeleteBranchNursery",
+    "RelativePath": "BranchNursery/{language}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.BranchNurseryController",
+    "Method": "GetAllParents",
+    "RelativePath": "BranchNursery/{language}/parents/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.EmployeeController",
+    "Method": "CreateEmployee",
+    "RelativePath": "Employee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "Prime_Children.Core.Features.UserDataEntry.Commands.Models.CreateEmployeeCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.EmployeeController",
+    "Method": "Delete",
+    "RelativePath": "Employee/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.EmployeeController",
+    "Method": "GetAllEmployee",
+    "RelativePath": "Employee/{language}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.EmployeeController",
+    "Method": "GetEmployeeById",
+    "RelativePath": "Employee/{language}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.HeadManagerController",
+    "Method": "CreateHeadManager",
+    "RelativePath": "HeadManager",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "headManager",
+        "Type": "Prime_Children.Core.Features.Head_Manager.Commands.Models.CreateHeadManagerCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.HeadManagerController",
+    "Method": "Delete",
+    "RelativePath": "HeadManager/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.HeadManagerController",
+    "Method": "Get",
+    "RelativePath": "HeadManager/{language}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.HeadManagerController",
+    "Method": "GetAll",
+    "RelativePath": "HeadManager/{language}/All",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ManagerController",
+    "Method": "CreateManager",
+    "RelativePath": "Manager",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "manager",
+        "Type": "Prime_Children.Core.Features.Managers.Commands.Models.CreateManagerCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ManagerController",
+    "Method": "DeleteManager",
+    "RelativePath": "Manager/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ManagerController",
+    "Method": "GetManagerById",
+    "RelativePath": "Manager/{language}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.NurseryController",
+    "Method": "CreateNursery",
+    "RelativePath": "Nursery",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nursery",
+        "Type": "Prime_Children.Core.Features.Main_Nursery.Commands.Models.CreateNurseryCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.NurseryController",
+    "Method": "GetNursery",
+    "RelativePath": "Nursery/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.NurseryController",
+    "Method": "DeleteNursery",
+    "RelativePath": "Nursery/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.NurseryController",
+    "Method": "GetNurseryDetailsByManagerId",
+    "RelativePath": "Nursery/Manager/{managerId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "managerId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ParentController",
+    "Method": "CreateParent",
+    "RelativePath": "Parent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "teacher",
+        "Type": "Prime_Children.Core.Features.Parents.Commands.Models.CreateParentsCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ParentController",
+    "Method": "DeleteParent",
+    "RelativePath": "Parent",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "parent",
+        "Type": "Prime_Children.Core.Features.Parents.Commands.Models.DeleteParentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ParentController",
+    "Method": "GetParent",
+    "RelativePath": "Parent/{language}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.ParentController",
+    "Method": "ListOfParents",
+    "RelativePath": "Parent/Many",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "parents",
+        "Type": "System.Collections.Generic.List\u00601[[Prime_Children.Core.Features.Parents.Commands.Models.CreateParentsCommand, Prime-Children.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.RoomController",
+    "Method": "CreateRoom",
+    "RelativePath": "Room",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "room",
+        "Type": "Prime_Children.Core.Features.Rooms.Commands.Model.CreateRoomCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.RoomController",
+    "Method": "DeleteRoom",
+    "RelativePath": "Room",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "room",
+        "Type": "Prime_Children.Core.Features.Rooms.Commands.Model.DeleteRoomCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.RoomController",
+    "Method": "GetAllStudentsInRoom",
+    "RelativePath": "Room/{lang}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.RoomController",
+    "Method": "AddStudentToRoom",
+    "RelativePath": "Room/AddStudent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "room",
+        "Type": "Prime_Children.Core.Features.Rooms.Commands.Model.AddStudentToRoomCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.RoomController",
+    "Method": "GetAllRoominBranch",
+    "RelativePath": "Room/Branch/{lang}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.StudnetController",
+    "Method": "CreateStudent",
+    "RelativePath": "Studnet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "Prime_Children.Core.Features.Students.Commands.Models.CreateStudentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.StudnetController",
+    "Method": "DeleteParent",
+    "RelativePath": "Studnet",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "Prime_Children.Core.Features.Students.Commands.Models.DeleteStudentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.StudnetController",
+    "Method": "GetAllStudentyByParentId",
+    "RelativePath": "Studnet/{lang}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.StudnetController",
+    "Method": "GetAllStudentsByBranchId",
+    "RelativePath": "Studnet/ByBranch/{lang}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.StudnetController",
+    "Method": "GetAllStudentsInMainNursery",
+    "RelativePath": "Studnet/MainNursery/{lang}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.StudnetController",
+    "Method": "GetAllStudentsNotAssignToRoom",
+    "RelativePath": "Studnet/OutRoom/{lang}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lang",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.TeacherController",
+    "Method": "CreateTeacher",
+    "RelativePath": "Teacher",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "teacher",
+        "Type": "Prime_Children.Core.Features.Teachers.Commands.Models.CreateTeacherCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.TeacherController",
+    "Method": "DeleteTeacher",
+    "RelativePath": "Teacher/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.TeacherController",
+    "Method": "GetTeacherById",
+    "RelativePath": "Teacher/{language}/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.TeacherController",
+    "Method": "GetAllTeacherByBranchNurseryId",
+    "RelativePath": "Teacher/{language}/BranchNursery/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Prime_Children_API.Controllers.TeacherController",
+    "Method": "CreateTeacher",
+    "RelativePath": "Teacher/many",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "teachers",
+        "Type": "System.Collections.Generic.List\u00601[[Prime_Children.Core.Features.Teachers.Commands.Models.CreateTeacherCommand, Prime-Children.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
